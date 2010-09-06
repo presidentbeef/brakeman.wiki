@@ -2,19 +2,19 @@
 
 Cross site scripting warnings are raised when a parameter or model attribute is output through a view without being escaped.
 
-See http://guides.rubyonrails.org/security.html#cross-site-scripting-xss for details.
+See [the Ruby Security Guide](http://guides.rubyonrails.org/security.html#cross-site-scripting-xss) for details.
 
 ### SQL Injection
 
 String interpolation or concatenation has been detected in an SQL query. Use parameterized queries instead.
 
-See http://guides.rubyonrails.org/security.html#sql-injection for details.
+See [the Ruby Security Guide](http://guides.rubyonrails.org/security.html#sql-injection) for details.
 
 ### Command Injection
 
 Request parameters or string interpolation has been detected in a `system` call. This can lead to someone executing arbitrary commands. Use the safe form of `system` instead, which will pass in arguments safely.
 
-See http://guides.rubyonrails.org/security.html#command-line-injection for details.
+See [the Ruby Security Guide](http://guides.rubyonrails.org/security.html#command-line-injection) for details.
 
 ### Mass Assignment
 
@@ -22,7 +22,7 @@ Mass assignment is a method for initializing models. If the attributes which are
 
 Mass assignment can be disabled globally.
 
-Please see http://railspikes.com/2008/9/22/is-your-rails-application-safe-from-mass-assignment for more details.
+Please see [this page](http://railspikes.com/2008/9/22/is-your-rails-application-safe-from-mass-assignment) for more details.
 
 ### Attribute Restriction
 
@@ -36,7 +36,7 @@ Note that disabling mass assignment globally will suppress these warnings.
 
 No call to `protect_from_forgery` was found in `ApplicationController`. This method prevents CSRF.
 
-See http://guides.rubyonrails.org/security.html#cross-site-request-forgery-csrf for details.
+See [the Ruby Security Guide](http://guides.rubyonrails.org/security.html#cross-site-request-forgery-csrf) for details.
 
 ### Redirect
 
@@ -44,7 +44,7 @@ Redirects which rely on user-supplied values can be used to "spoof" websites or 
 
 This warning is shown when request parameters are used inside a call to `redirect_to`.
 
-See http://www.owasp.org/index.php/Top_10_2010-A10 for more information.
+See this [OWASP page](http://www.owasp.org/index.php/Top_10_2010-A10) for more information.
 
 ### Default Routes
 
@@ -58,7 +58,7 @@ Default routes can be dangerous if methods are made public which are not intende
 
 Calls to `validates_format_of ..., :with => //` which do not use `\A` and `\z` as anchors will cause this warning. Using `^` and `$` is not sufficient, as `$` will only match up to a new line. This allows an attacker to put whatever malicious input they would like after a new line character.
 
-See http://guides.rubyonrails.org/security.html#regular-expressions for details.
+See [the Ruby Security Guide](http://guides.rubyonrails.org/security.html#regular-expressions) for details.
 
 ### Dynamic Render Path
 
