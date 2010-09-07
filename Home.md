@@ -1,5 +1,23 @@
 Brakeman is a static analysis tool for finding security vulnerabilities in Rails (<3.0) applications. Point it at the root directory of your Rails application code and it will generate a report listing any potential vulnerabilities it has found.
 
+### Advantages
+
+Unlike typical website vulnerability scanners, such as [SkipFish](http://code.google.com/p/skipfish/), [WebInspect](https://h10078.www1.hp.com/cda/hpms/display/main/hpms_content.jsp?zn=bto&cp=1-11-201-200^9570_4000_100__), [Burp Suite](http://portswigger.net/suite/), etc., brakeman scans your source code for vulnerabilities. This means security testing can begin at any stage of development. There is no need for deployment or setting up the full web stack. In fact, your code does not even need to be fully functional.
+
+Because brakeman does not rely on following links on your website, it can perform a more thorough scan of your application. It is also possible to find vulnerabilities before they are actually exploitable from the live website.
+
+Brakeman can also check your Rails application for specific global settings or best practices.
+
+Each check is performed independently, so it is possible to run only a specific check or a subset of all available checks. Adding checks is also fairly simple, depending on what information the check requires.
+
+### Reports
+
+Brakeman can currently generate text, HTML, and CSV reports. HTML reports are recommended, however, as they provide the most information.
+
+To get an idea of what the reports look like, please see [[Example Reports]].
+
+### More Information
+
 For more information on the vulnerabilities reported by brakeman, please see the list of [[Warning Types]].
 
 See [[Options]] for information on settings available when running brakeman.
