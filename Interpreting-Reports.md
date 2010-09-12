@@ -1,3 +1,7 @@
+### What is the number in parentheses (red in HTML) in the report summary?
+
+That number indicates how many high confidence warnings were found.
+
 ### Why are line numbers reported wrong?
 
 Line numbers are sometimes off. This can be due to the [parser](http://rubyforge.org/tracker/index.php?func=detail&aid=26435&group_id=439&atid=1778) reporting the wrong line number, or occasionally there is a bug in brakeman.
