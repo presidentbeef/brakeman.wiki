@@ -19,3 +19,7 @@ The code in the warning is what is seen by brakeman, while the code in the conte
 ### Why is a variable shown as "SomeModel.new" when it clearly is not?
 
 Records from a model will be sometimes displayed this way. This happens, for example, when a collection of query results is being iterated over.
+
+### Brakeman reports 0 warnings. Am I safe?
+
+**No**. It just means Brakeman didn't find any problems. There may be vulnerabilities Brakeman does not test for or did not discover. No security tool has 100% coverage.
