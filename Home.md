@@ -16,6 +16,14 @@ Brakeman can currently generate text, HTML, and CSV reports. HTML reports are re
 
 To get an idea of what the reports look like, please see [[Example Reports]].
 
+### Further Tests
+
+If you have an idea for a vulnerability or best practice Brakeman might be able to test for, please file an issue containing your idea. Ideas are welcome!
+
+### Missed Vulnerabilities
+
+If you have some code that you know contains a vulnerability, yet Brakeman failed to report it, please file an issue with code demonstrating the problem.
+
 ### More Information
 
 For more information on the vulnerabilities reported by brakeman, please see the list of [[Warning Types]].
