@@ -24,6 +24,6 @@ Maybe there needs to be a better architecture for this, too.
 
 Currently, the methods `average, count, maximum, minimum`, and `sum` are not considered model attributes when checking for cross site scripting. Allow the user to add methods to that list.
 
-**Support Comparing Reports*
+**Support Comparing Reports**
 
 For example, if Brakeman is run as a commit hook or a nightly cron job, have it be able to know if there have been any changes in the report.
