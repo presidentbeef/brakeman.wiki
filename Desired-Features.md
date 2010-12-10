@@ -1,5 +1,13 @@
 a.k.a. "TODO List"
 
+**Test Suite**
+
+Brakeman needs tests. It is scary to make changes without them.
+
+**Rails 3**
+
+Rails 3 is here to stay, maybe Brakeman 1.0.0?
+
 **Document How to Create Checks**
 
 Put up a guide for how to add checks to Brakeman.
@@ -7,10 +15,6 @@ Put up a guide for how to add checks to Brakeman.
 **Check for Symbol Creation**
 
 Look for parameters being turned into symbols (potential memory DOS kind of vulnerability).
-
-**Test Suite**
-
-Brakeman needs tests. It is scary to make changes without them.
 
 **PDF Support**
 
