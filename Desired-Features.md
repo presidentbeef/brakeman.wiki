@@ -8,6 +8,8 @@ Brakeman needs tests. It is scary to make changes without them.
 
 Rails 3 is here to stay, maybe Brakeman 1.0.0?
 
+See [[Issue 2|https://github.com/presidentbeef/brakeman/issues/#issue/2]] and feel free to comment there.
+
 **Document How to Create Checks**
 
 Put up a guide for how to add checks to Brakeman.
