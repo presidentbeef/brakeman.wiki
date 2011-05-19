@@ -8,7 +8,11 @@ To specify an output file for the results:
 
 **Output Format**
 
-The output format is determined by the file extension used with the `-o` option or by using the `-f` option. Current options are: `text`, `html`, and `csv`.
+The output format is determined by the file extension used with the `-o` option or by using the `-f` option. Current options are: `text`, `html`, `tabs`, and `csv`.
+
+**Message Length**
+
+By default, brakeman truncates warning messages to 100 characters. The `--message-limit` option can be used to adjust this. Setting the limit to `-1` will disable truncation completely.
 
 **Quiet Operation**
 
@@ -21,6 +25,20 @@ To suppress informational warnings and just output the report:
 To see all kinds of debugging information:
 
     brakeman -d path/to/rails/app/root
+
+### Scanning Options
+
+**Specify Path to Application**
+
+Usually the path to the Rails app is the last argument. Optionally, the `--path` option can be used to specify a path.
+
+**Manually Turn on XSS Protection**
+
+If you are using the `rails_xss` gem, but Brakeman is not detecting it, the `--escape-html` option will use Erubis for rendering ERB files and turn on HTML escaping.
+
+**Manually Turn on Rails 3 Support**
+
+Brakeman should detect Rails 3 applications, but if not the `-3` will switch Brakeman to Rails 3 mode.
 
 **Specifying Which Checks to Run**
 
@@ -39,10 +57,6 @@ To do the opposite and only run a certain set of tests:
 **Report Routes**
 
 To see what actions brakeman has detected as being routes, use the `--routes` option.
-
-**Message Length**
-
-By default, brakeman truncates warning messages to 100 characters. The `--message-limit` option can be used to adjust this. Setting the limit to `-1` will disable truncation completely.
 
 ### Warning Options
 
