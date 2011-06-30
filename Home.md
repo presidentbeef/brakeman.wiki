@@ -1,4 +1,4 @@
-Brakeman is a static analysis tool for finding security vulnerabilities in Rails (<3.0) applications. Point it at the root directory of your Rails application code and it will generate a report listing any potential vulnerabilities it has found.
+Brakeman is a static analysis tool for finding security vulnerabilities in Rails applications. Point it at the root directory of your Rails application code and it will generate a report listing any potential vulnerabilities it has found.
 
 ### Advantages
 
@@ -15,6 +15,8 @@ Each check is performed independently, so it is possible to run only a specific 
 Brakeman can currently generate text, HTML, and CSV reports. HTML reports are recommended, however, as they provide the most information.
 
 To get an idea of what the reports look like, please see [[Example Reports]].
+
+Brakeman also works with the [Jenkins/Hudson](https://github.com/presidentbeef/brakeman-jenkins-plugin) continuous integration tool, for automatic report generation and alerts.
 
 ### Further Tests
 
