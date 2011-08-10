@@ -36,6 +36,8 @@ Check [[Interpreting Reports]] for tips on understanding the reports generated b
 
 You may also want to contribute to the [[Desired Features]].
 
+There are some somewhat [[Similar Projects]] out there, too.
+
 Documentation from the code is available [online](http://rdoc.info/github/presidentbeef/brakeman/master/frames).
 
 Finally, here are some [slides](http://cs.ucla.edu/~collins/documents/Justin_Collins-Brakeman-10-14-10.pdf) (PDF) from a presentation on Brakeman.
