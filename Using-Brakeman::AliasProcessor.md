@@ -18,6 +18,26 @@ x = 10
 10
 ```
 
+## Simple Math
+
+```ruby
+x = 8 * 5
+y = 32 / 8
+y -= 2
+x += y
+x
+```
+
+becomes
+
+```ruby
+x = 40
+y = 4
+y = 2
+x = 42
+42
+```
+
 ## String Concatenation
 
 ```ruby
