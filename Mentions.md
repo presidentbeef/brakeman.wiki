@@ -7,3 +7,5 @@
 [Source Barcelona Presentation](http://www.slideshare.net/SOURCEConference/security-goodnesswithrorv2)
 
 [Ruby5 Podcast](http://ruby5.envylabs.com/episodes/234-episode-230-december-13th-2011)
+
+[Ruby Weekly](http://rubyweekly.com/archive/72.html)
