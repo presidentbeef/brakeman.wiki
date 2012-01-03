@@ -222,3 +222,18 @@ x.y = 10
 x.y ||= "not this!"
 p(10)
 ```
+
+## Unknown hash
+
+```ruby
+some_hash[:x] = 1
+
+p some_hash[:x]
+```
+
+becomes
+
+```ruby
+some_hash[:x] = 1
+p(1)
+```
