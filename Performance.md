@@ -1,73 +1,74 @@
-**Brakeman 1.3.pre**
+**Brakeman 1.3.0**
 
 ```
 ======================================================
 Used jruby 1.7.0.dev (ruby-1.9.3-p28) (2012-01-27 3163d6c) (OpenJDK 64-Bit Server VM 1.6.0_22) [linux-amd64-java]
-Started at 2012-02-06 09:41:36 -0800
-Finished at 2012-02-06 09:43:08 -0800
+Started at 2012-02-08 14:08:11 -0800
+Finished at 2012-02-08 14:09:43 -0800
 Scanned 2 path(s)
-Total time: 92.58399987220764s
+Total time: 92.09000015258789s
 -------------------------------------------------------
-../nventory/trunk/server/ @ 2012-02-06 09:42:09 -0800
+../nventory/trunk/server/ @ 2012-02-08 14:08:44 -0800
   66 controllers, 59 models, 1568 templates, 0 errors
-  total_time:                    59.636000 (59.636000)
-  parse_ruby:                    12.300001 (12.301000)
-  template_processing:             7.993002 (7.974002)
-  index_call_sites:                6.437000 (6.437000)
-  template_alias_processing:       3.715001 (3.723001)
-  all_checks:                      3.451000 (3.451000)
-  check_cross_site_scripting:      3.448000 (3.448000)
-  check_mass_assignment:           2.856000 (2.856000)
-  check_link_to:                   1.933000 (1.933000)
-  controller_processing:           0.670000 (0.671000)
+  total_time:                    59.136000 (59.136000)
+  parse_ruby:                    12.046000 (12.049000)
+  template_processing:             8.690997 (8.685997)
+  index_call_sites:                6.315000 (6.315000)
+  all_checks:                      3.426000 (3.426000)
+  check_cross_site_scripting:      3.423000 (3.423000)
+  template_alias_processing:       3.417000 (3.423000)
+  check_mass_assignment:           2.799000 (2.799000)
+  check_link_to:                   1.852000 (1.852000)
+  check_execute:                   0.915000 (0.915000)
 -------------------------------------------------------
-../redmine/ @ 2012-02-06 09:41:36 -0800
+../redmine/ @ 2012-02-08 14:08:11 -0800
   52 controllers, 70 models, 531 templates, 0 errors
-  total_time:                    32.944000 (32.944000)
-  parse_ruby:                    16.125001 (16.132001)
-  library_processing:              2.499001 (2.501001)
+  total_time:                    32.950000 (32.950000)
+  parse_ruby:                    15.951000 (15.952000)
+  library_processing:              2.632001 (2.634001)
   index_call_sites:                2.371000 (2.371000)
-  template_processing:             2.324000 (2.313999)
-  template_alias_processing:       1.886000 (1.884000)
-  all_checks:                      1.163000 (1.163000)
-  check_cross_site_scripting:      1.157000 (1.157000)
-  model_alias_processing:          0.629999 (0.628999)
-  model_processing:                0.370001 (0.370001)
+  template_processing:             2.291998 (2.293998)
+  template_alias_processing:       1.885000 (1.885000)
+  all_checks:                      1.172000 (1.172000)
+  check_cross_site_scripting:      1.139000 (1.138000)
+  model_alias_processing:          0.628000 (0.629000)
+  controller_processing:           0.366000 (0.367001)
 ======================================================
 ======================================================
 Used ruby 1.9.3p0 (2011-10-30 revision 33570) [x86_64-linux]
-Started at 2012-02-06 09:37:51 -0800
-Finished at 2012-02-06 09:41:29 -0800
+Started at 2012-02-08 14:04:32 -0800
+Finished at 2012-02-08 14:08:04 -0800
 Scanned 2 path(s)
-Total time: 217.7s
+Total time: 210.94000000000003s
 -------------------------------------------------------
-../nventory/trunk/server/ @ 2012-02-06 09:38:36 -0800
+../nventory/trunk/server/ @ 2012-02-08 14:05:17 -0800
   66 controllers, 59 models, 1568 templates, 0 errors
-  total_time:                  173.260000 (173.389435)
-  index_call_sites:              39.730000 (39.606869)
-  template_processing:           22.320000 (22.101666)
-  all_checks:                    15.880000 (15.890470)
-  check_cross_site_scripting:    15.280000 (15.266708)
-  check_mass_assignment:         11.740000 (11.747580)
-  parse_ruby:                      9.440000 (9.372925)
-  check_link_to:                   6.340000 (6.339357)
-  template_alias_processing:       5.000000 (4.944772)
-  controller_processing:           0.770000 (0.832502)
+  total_time:                  167.140000 (167.387690)
+  index_call_sites:              38.880000 (38.733748)
+  template_processing:           19.930000 (19.784595)
+  all_checks:                    15.380000 (15.377155)
+  check_cross_site_scripting:    14.750000 (14.747721)
+  check_mass_assignment:         10.860000 (10.863443)
+  parse_ruby:                      8.870000 (8.851872)
+  check_link_to:                   8.680000 (8.690533)
+  template_alias_processing:       4.980000 (4.938768)
+  controller_processing:           1.190000 (1.155302)
 -------------------------------------------------------
-../redmine/ @ 2012-02-06 09:37:51 -0800
+../redmine/ @ 2012-02-08 14:04:32 -0800
   52 controllers, 70 models, 531 templates, 0 errors
-  total_time:                    44.440000 (44.553298)
-  parse_ruby:                    12.560000 (12.508868)
-  index_call_sites:                7.200000 (7.144291)
-  template_processing:             4.060000 (3.974561)
-  template_alias_processing:       3.850000 (3.714645)
-  all_checks:                      2.700000 (2.716773)
-  library_processing:              2.440000 (2.478151)
-  check_cross_site_scripting:      2.130000 (2.122230)
-  model_alias_processing:          1.410000 (1.421437)
-  model_processing:                0.720000 (0.745671)
+  total_time:                    43.800000 (44.061336)
+  parse_ruby:                    12.140000 (11.900348)
+  index_call_sites:                7.460000 (7.421273)
+  template_processing:             3.960000 (4.024934)
+  template_alias_processing:       3.820000 (3.796112)
+  all_checks:                      2.410000 (2.413412)
+  library_processing:              2.330000 (2.292075)
+  check_cross_site_scripting:      2.120000 (2.112267)
+  model_alias_processing:          1.210000 (1.189349)
+  controller_processing:           0.790000 (0.768184)
 ======================================================
 ```
+
 **Brakeman 1.2.2**
 ```
 ======================================================
@@ -171,6 +172,17 @@ Total time: 1563.91s
 =======================================================
 ```
 
+To run benchmarks:
+
+```
+git clone git://github.com/presidentbeef/brakeman.git
+cd brakeman
+git checkout benchmark
+git merge master
+ruby ./conductor.rb /path/to/a_rails_app/
+```
+
+I ran:
 `rvm all do ./conductor.rb ../redmine/ ../nventory/trunk/server/ >> output`
 
 Intel(R) Xeon(R) CPU E5430 @ 2.66GHz x 8
