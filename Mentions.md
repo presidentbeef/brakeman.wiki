@@ -15,3 +15,6 @@
 [HighGroove Blog](http://highgroove.com/articles/2012/02/07/red%2C-green%2C-refactor---the-tools-for-success.html)
 
 [Security Weekly](http://us4.campaign-archive1.com/?u=61595059fed7b201f3948c86f&id=b6cccedbfa)
+
+[Bad coding with Ruby on Rails - Presentation](http://prezi.com/zn6ixh6n4obl/bad-coding-with-ruby-on-rails/)
+
