@@ -2,5 +2,6 @@
 
 * [Twitter](http://twitter.com)
 * [University of Washington Center for Commercialization](http://depts.washington.edu/uwc4c)
+* [RightScale](http://www.rightscale.com)
 
 Feel free to add your own company/organization to the list!
