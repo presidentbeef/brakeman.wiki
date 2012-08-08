@@ -8,7 +8,7 @@
 
 [Ruby5 Podcast](http://ruby5.envylabs.com/episodes/234-episode-230-december-13th-2011)
 
-[Ruby Weekly](http://rubyweekly.com/archive/72.html), [Again](http://rubyweekly.com/archive/98.html)
+[Ruby Weekly](http://rubyweekly.com/archive/72.html), [Again](http://rubyweekly.com/archive/98.html), and [Again](http://rubyweekly.com/archive/104.html)
 
 [Mark Curphey](http://www.curphey.com/2012/01/kudos-for-guard-brakeman/)
 
