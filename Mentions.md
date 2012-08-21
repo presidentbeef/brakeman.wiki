@@ -1,4 +1,5 @@
 **Sites mentioning Brakeman**
+
 [Ruby Freelancers](http://rubyfreelancers.com/the-ruby-freelancers-show-023-the-time-tracking-experiment/)
 
 [Ruby Weekly](http://rubyweekly.com/archive/72.html), [Again](http://rubyweekly.com/archive/98.html), and [Again](http://rubyweekly.com/archive/104.html)
