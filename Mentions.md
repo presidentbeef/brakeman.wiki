@@ -8,7 +8,7 @@
 
 [Security Weekly](http://us4.campaign-archive1.com/?u=61595059fed7b201f3948c86f&id=b6cccedbfa)
 
-[HighGroove Blog](http://highgroove.com/articles/2012/02/07/red%2C-green%2C-refactor---the-tools-for-success.html)
+[HighGroove Blog](http://highgroove.com/articles/2012/02/07/red%2C-green%2C-refactor---the-tools-for-success.html), [Again](http://highgroove.com/articles/2012/06/11/evolving-a-security-auditing-methodology.html)
 
 [Mark Curphey](http://www.curphey.com/2012/01/kudos-for-guard-brakeman/)
 
