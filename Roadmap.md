@@ -20,6 +20,7 @@ This is a tentative roadmap/TODO list for Brakeman.
 * False positive configuration
 * Fix how mixin methods are handled - need to be duped
 * Standardize default config file location
+* Move `test/tests/test_*` to `test/tests/*`
 * Move Checks information into Tracker#report where it makes sense
 * Prettier HTML output
 
