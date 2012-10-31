@@ -6,3 +6,5 @@
 * [GitHub](https://github.com)
 
 Feel free to add your own company/organization to the list!
+
+If the list grows long enough, we'd like to show it on the official site.
