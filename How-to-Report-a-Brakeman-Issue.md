@@ -32,14 +32,14 @@ When reporting an error, please include all information about the error, includi
 
 ### False Positives/False Negatives
 
-False positives are warnings which are reported as problems, but are actually safe. (False negatives are when warnings should have been reported, but were not). False positives are expected to nearly any kind of security automation tool, but that doesn't mean we cannot try to minimize them.
+False positives are warnings which are reported as problems, but are actually safe. (False negatives are when warnings should have been reported, but were not). False positives are expected to nearly any kind of security automation tool, but that doesn't mean we shouldn't try to minimize them.
 
-False positives/negatives generally fall into four categories:
+False positives/negatives typically fall into four categories:
 
 1. Ones Brakeman *should* detect, but doesn't (bugs, ignorance, or just haven't gotten to it)
 2. Ones Brakeman *could* detect, but would be very difficult
 3. Ones for which there is no way to statically detect
-4. Ones which are not really problems (false false positives?)
+4. Ones which are actually problems (false false positives?)
 
 Determining which of these categories a given issue falls into can be difficult, so the best thing to do is to report suspected false positives/negatives. For bonus points, submit a pull request with a failing test that demonstrates the issue.
 
