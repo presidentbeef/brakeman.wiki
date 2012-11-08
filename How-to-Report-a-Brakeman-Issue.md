@@ -54,7 +54,7 @@ Please follow the typical GitHub flow:
 * Create a new branch `git checkout -b fix_some_broken_stuff`
 * Add new tests
 * Make fixes, follow coding conventions of project
-* Run tests
+* Run tests `ruby test/test.rb`
 * Push your changes `git push origin fix_some_broken_stuff`
 * Go to *your* fork, click "Submit pull request"
 * Provide a description of the bug and fix
