@@ -9,7 +9,7 @@ This is a tentative roadmap/TODO list for Brakeman.
 * Reduce Sexp creation
 * Fix "Unhandled resource option"
 * Session check is looking for `Rails3::...` which is silly
-* Fix [YAML.load false positive](https://github.com/presidentbeef/brakeman/issues/142)
+* _Fix [YAML.load false positive](https://github.com/presidentbeef/brakeman/issues/142)_
 * Fix [false positive on redirect to association](https://github.com/presidentbeef/brakeman/issues/111)
 
 ## 2.0
