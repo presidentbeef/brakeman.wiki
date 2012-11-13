@@ -1,4 +1,4 @@
-This is a tentative roadmap/TODO list for Brakeman.
+This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline versions, not necessarily the version the feature/fix will appear in.
 
 ## 1.9
 
