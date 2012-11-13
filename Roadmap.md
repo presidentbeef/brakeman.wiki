@@ -3,14 +3,14 @@ This is a tentative roadmap/TODO list for Brakeman.
 ## 1.9
 
 * Optional intra-procedural data flow for simple helper methods
-* Switch to `json` gem, or make `multi_json` work
+* _Switch to `multi_json` gem_
 * Output Brakeman version
 * Output scan duration
 * Reduce Sexp creation
-* Fix "Unhandled resource option"
+* _Fix "Unhandled resource option")_
 * Session check is looking for `Rails3::...` which is silly
 * _Fix [YAML.load false positive](https://github.com/presidentbeef/brakeman/issues/142)_
-* Fix [false positive on redirect to association](https://github.com/presidentbeef/brakeman/issues/111)
+* _Fix [false positive on redirect to association](https://github.com/presidentbeef/brakeman/issues/111)_
 
 ## 2.0
 
