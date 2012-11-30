@@ -4,8 +4,8 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 
 * Optional intra-procedural data flow for simple helper methods
 * _Switch to `multi_json` gem_
-* Output Brakeman version
-* Output scan duration
+* _Output Brakeman version_
+* _Output scan duration_
 * Reduce Sexp creation
 * _Fix "Unhandled resource option")_
 * Session check is looking for `Rails3::...` which is silly
@@ -15,14 +15,15 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 ## 2.0
 
 * Handle Rails 4 [strong parameters](https://github.com/presidentbeef/brakeman/issues/88)
-* Update to RubyParser 3.0
+* _Update to RubyParser 3.0_
 * Add libs to call index
 * False positive configuration
 * Fix how mixin methods are handled - need to be duped
 * Standardize default config file location
 * Move `test/tests/test_*` to `test/tests/*`
 * Move Checks information into Tracker#report where it makes sense
-* Prettier HTML output
+* Remote `timestamp` from JSON output
+* Prettier HTML output?
 
 ## Some Day
 
