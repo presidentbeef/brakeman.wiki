@@ -5,6 +5,7 @@
 * [RightScale](http://www.rightscale.com)
 * [GitHub](https://github.com)
 * [MPower Payments](http://www.mpowerpayments.com)
+* [Groupon](http://groupon.com)
 
 Feel free to add your own company/organization to the list!
 
