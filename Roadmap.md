@@ -23,6 +23,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Move `test/tests/test_*` to `test/tests/*`
 * Move Checks information into Tracker#report where it makes sense
 * Remote `timestamp` from JSON output
+* Fix rescans that take forever
 * Prettier HTML output (?)
 
 ## 2.1
