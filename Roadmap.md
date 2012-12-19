@@ -6,7 +6,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * _Switch to `multi_json` gem_
 * _Output Brakeman version_
 * _Output scan duration_
-* Reduce Sexp creation
+* _Reduce Sexp creation_
 * _Fix "Unhandled resource option")_
 * Session check is looking for `Rails3::...` which is silly
 * _Fix [YAML.load false positive](https://github.com/presidentbeef/brakeman/issues/142)_
