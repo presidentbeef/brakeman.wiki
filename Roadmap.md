@@ -23,10 +23,15 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Move `test/tests/test_*` to `test/tests/*`
 * Move Checks information into Tracker#report where it makes sense
 * Remote `timestamp` from JSON output
-* Prettier HTML output?
+* Prettier HTML output (?)
+
+## 2.1
+* Get rid of `Tracker#check_initializers` and `FindCall`
+* Add "render path" to JSON output
 
 ## Some Day
 
 * Add remediation steps to warnings when created
 * Add `number_with_delimiter`, etc, to known bad, but have to check for `:raise => true`
 * Better highlighting of user input in HTML output
+* Clean up RubyParser "warnings"
