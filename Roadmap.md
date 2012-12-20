@@ -29,6 +29,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 ## 2.1
 * Get rid of `Tracker#check_initializers` and `FindCall`
 * Add "render path" to JSON output
+* Allow `--compare` and `-o`/`-f` together for nicer diff reports
 
 ## Some Day
 
