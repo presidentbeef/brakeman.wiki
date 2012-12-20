@@ -14,6 +14,10 @@ Each check is performed independently, so it is possible to run only a specific 
 
 Are you using Brakeman? Want to know who is? Check out [this page](https://github.com/presidentbeef/brakeman/wiki/Brakeman-Users) to view or add your company to the list of those who have adopted Brakeman.
 
+## Future Brakeman
+
+See the [Roadmap](Roadmap) for planned features/fixes.
+
 ### More Information
 
 The [main Brakeman site](http://brakemanscanner.org) has much more information about using Brakeman.
