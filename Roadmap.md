@@ -14,9 +14,10 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 
 ## 2.0
 
-* Handle Rails 4 [strong parameters](https://github.com/presidentbeef/brakeman/issues/88)
+* _Handle Rails 4 [strong parameters](https://github.com/presidentbeef/brakeman/issues/88)_
 * _Update to RubyParser 3.0_
 * Add libs to call index
+* Scan helpers and make them available in views for interprocedural analysis
 * False positive configuration
 * Fix how mixin methods are handled - need to be duped
 * Standardize default config file location
