@@ -16,7 +16,7 @@ Are you using Brakeman? Want to know who is? Check out [this page](https://githu
 
 ### Future Brakeman
 
-See the [Roadmap](Roadmap) for planned features/fixes.
+See the [Roadmap](https://github.com/presidentbeef/brakeman/wiki/Roadmap) for planned features/fixes.
 
 ### More Information
 
