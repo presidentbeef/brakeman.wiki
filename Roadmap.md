@@ -1,4 +1,4 @@
-This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline versions, not necessarily the version the feature/fix will appear in.
+This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline versions, not necessarily the version the feature/fix will appear in. Items in _italics_ have been merged into master.
 
 ## 1.9
 
