@@ -12,6 +12,11 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * _Fix [YAML.load false positive](https://github.com/presidentbeef/brakeman/issues/142)_
 * _Fix [false positive on redirect to association](https://github.com/presidentbeef/brakeman/issues/111)_
 
+## 1.9.1
+
+* Handle `append_before_filter` and `prepend_before_filter`
+* Add "render path" to JSON output
+
 ## 2.0
 
 * _Handle Rails 4 [strong parameters](https://github.com/presidentbeef/brakeman/issues/88)_
@@ -24,12 +29,10 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Move `test/tests/test_*` to `test/tests/*`
 * Move Checks information into Tracker#report where it makes sense
 * Remote `timestamp` from JSON output
-* Fix rescans that take forever
 * Prettier HTML output (?)
 
 ## 2.1
 * Get rid of `Tracker#check_initializers` and `FindCall`
-* Add "render path" to JSON output
 * Allow `--compare` and `-o`/`-f` together for nicer diff reports
 
 ## Some Day
