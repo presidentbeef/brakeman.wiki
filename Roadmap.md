@@ -30,6 +30,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Move Checks information into Tracker#report where it makes sense
 * Remote `timestamp` from JSON output
 * Prettier HTML output (?)
+* Relative paths by default for JSON
 
 ## 2.1
 * Get rid of `Tracker#check_initializers` and `FindCall`
