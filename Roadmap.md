@@ -31,6 +31,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Remote `timestamp` from JSON output
 * Prettier HTML output (?)
 * Relative paths by default for JSON
+* Split into two packages, brakeman + brakeman-min
 
 ## 2.1
 * Get rid of `Tracker#check_initializers` and `FindCall`
