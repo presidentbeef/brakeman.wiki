@@ -16,6 +16,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 
 * Handle `append_before_filter` and `prepend_before_filter`
 * Add "render path" to JSON output
+* Warning identifiers
 
 ## 2.0
 
