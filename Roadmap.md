@@ -12,7 +12,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * _Fix [YAML.load false positive](https://github.com/presidentbeef/brakeman/issues/142)_
 * _Fix [false positive on redirect to association](https://github.com/presidentbeef/brakeman/issues/111)_
 
-## 1.9.1
+## 1.9.2
 
 * Handle `append_before_filter` and `prepend_before_filter`
 * Add "render path" to JSON output
