@@ -1,5 +1,3 @@
-_(Work in progress)_
-
 Reporting issues is one of the most helpful ways of improving Brakeman. If submitting a full bug report seems like overkill, please try the [mailing list](http://brakemanscanner.org/contact/) or [Twitter](twitter.com/brakeman).
 
 ## Submitting an Issue
@@ -16,7 +14,7 @@ The worst bugs are when an error causes Brakeman to exit prematurely and not gen
 
 When reporting a crash, please include the stack trace.
 
-### "Hangings" or "Stucks" Scans
+### "Hanging" or "Stuck" Scans
 
 If Brakeman appears to hang (output is not updating), please read [these instructions](http://brakemanscanner.org/docs/troubleshooting/hanging/).
 
