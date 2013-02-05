@@ -14,6 +14,12 @@ Each check is performed independently, so it is possible to run only a specific 
 
 Are you using Brakeman? Want to know who is? Check out [this page](https://github.com/presidentbeef/brakeman/wiki/Brakeman-Users) to view or add your company to the list of those who have adopted Brakeman.
 
+### Reporting Problems
+
+Please [report](https://github.com/presidentbeef/brakeman/issues) any problems you have when using Brakeman!
+
+For more information about reporting an issue with Brakeman or submitting a pull request, please read [this page](https://github.com/presidentbeef/brakeman/wiki/How-to-Report-a-Brakeman-Issue).
+
 ### Future Brakeman
 
 See the [Roadmap](https://github.com/presidentbeef/brakeman/wiki/Roadmap) for planned features/fixes.
