@@ -54,7 +54,7 @@ Please follow the typical GitHub flow:
 * Create a new branch `git checkout -b fix_some_broken_stuff`
 * Add new tests
 * Make fixes, follow coding conventions of project
-* Run tests `ruby test/test.rb`
+* Run tests with `ruby test/test.rb` or just `rake` 
 * Push your changes `git push origin fix_some_broken_stuff`
 * Go to *your* fork, click "Submit pull request"
 * Provide a description of the bug and fix
@@ -67,7 +67,6 @@ These are some code conventions to follow so your code fits into the rest of Bra
 * Must use typical Ruby 2 space indentation
 * Must work with Ruby 1.8
 * Prefer to wrap lines near 80 characters
-* Prefer `and` and `or` over `&&` and `||`
 
 ### Preparing Tests
 
@@ -79,7 +78,11 @@ To run Brakeman tests:
 
     ruby test/test.rb
 
-To check test coverage, install `simplecov` before running tests. Then open `coverage/index.html` in a browser.
+or
+
+    rake
+
+To check test coverage, install `simplecov` before running tests. Then open `coverage/index.html` in a browser. For a correct report, run the tests from the root directory.
 
 #### Add a Test Case
 
