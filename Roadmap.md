@@ -29,8 +29,7 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Standardize default config file location
 * Move `test/tests/test_*` to `test/tests/*`
 * Move Checks information into Tracker#report where it makes sense
-* Remote `timestamp` from JSON output
-* Prettier HTML output (?)
+* Remove `timestamp` from JSON output
 * Relative paths by default for JSON
 * Split into two packages, brakeman + brakeman-min
 
@@ -44,3 +43,4 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Add `number_with_delimiter`, etc, to known bad, but have to check for `:raise => true`
 * Better highlighting of user input in HTML output
 * Clean up RubyParser "warnings"
+* Prettier HTML output
