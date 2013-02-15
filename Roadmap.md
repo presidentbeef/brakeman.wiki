@@ -17,25 +17,37 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Handle `append_before_filter` and `prepend_before_filter`
 * Add "render path" to JSON output
 * Warning identifiers
+* [Expand `skip_before_filter` check](https://github.com/presidentbeef/brakeman/issues/199)
+* [Support for Slim](https://github.com/presidentbeef/brakeman/issues/214)
+
+## 1.9.4
+Bug fixes/CVEs only!
+
+* [Arel false positive in SQL](https://github.com/presidentbeef/brakeman/issues/245)
+* Fix false positive reports of `Model#id` and `to_json`
 
 ## 2.0
 
 * _Handle Rails 4 [strong parameters](https://github.com/presidentbeef/brakeman/issues/88)_
 * _Update to RubyParser 3.0_
-* Add libs to call index
-* Scan helpers and make them available in views for interprocedural analysis
-* False positive configuration
 * Fix how mixin methods are handled - need to be duped
 * Standardize default config file location
 * Move `test/tests/test_*` to `test/tests/*`
-* Move Checks information into Tracker#report where it makes sense
 * Remove `timestamp` from JSON output
 * Relative paths by default for JSON
-* Split into two packages, brakeman + brakeman-min
+* Combine YAML/Marshal/JSON/CSV `load` checks into single check
 
 ## 2.1
+
 * Get rid of `Tracker#check_initializers` and `FindCall`
 * Allow `--compare` and `-o`/`-f` together for nicer diff reports
+* Split into two packages, brakeman + brakeman-min
+
+## 2.x
+
+* False positive configuration
+* Scan helpers and make them available in views for inter-procedural analysis
+* Add libs to call index
 
 ## Some Day
 
@@ -44,3 +56,4 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 * Better highlighting of user input in HTML output
 * Clean up RubyParser "warnings"
 * Prettier HTML output
+* Move Checks information into Tracker#report where it makes sense
