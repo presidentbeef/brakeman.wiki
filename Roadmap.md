@@ -36,6 +36,7 @@ Bug fixes/CVEs only!
 * Remove `timestamp` from JSON output
 * Relative paths by default for JSON
 * Combine YAML/Marshal/JSON/CSV `load` checks into single check
+* Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"
 
 ## 2.1
 
