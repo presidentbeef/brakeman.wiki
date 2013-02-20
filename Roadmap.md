@@ -14,11 +14,11 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 
 ## 1.9.3
 
-* Handle `append_before_filter` and `prepend_before_filter`
+* _Handle `append_before_filter` and `prepend_before_filter`_
 * Add "render path" to JSON output
 * Warning identifiers
-* [Expand `skip_before_filter` check](https://github.com/presidentbeef/brakeman/issues/199)
-* [Support for Slim](https://github.com/presidentbeef/brakeman/issues/214)
+* _[Expand `skip_before_filter` check](https://github.com/presidentbeef/brakeman/issues/199)_
+* _[Support for Slim](https://github.com/presidentbeef/brakeman/issues/214)_
 
 ## 1.9.4
 Bug fixes/CVEs only!
