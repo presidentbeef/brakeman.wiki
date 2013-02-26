@@ -37,6 +37,7 @@ Bug fixes/CVEs only!
 * Relative paths by default for JSON
 * Combine YAML/Marshal/JSON/CSV `load` checks into single check
 * Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"
+* Normalize SQL CVE warning messages to be less verbose
 
 ## 2.1
 
