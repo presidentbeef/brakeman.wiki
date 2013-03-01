@@ -38,6 +38,7 @@ Bug fixes/CVEs only!
 * Combine YAML/Marshal/JSON/CSV `load` checks into single check
 * Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"
 * Normalize SQL CVE warning messages to be less verbose
+* Bump confidence on mass assignment with `attr_protected` to medium
 
 ## 2.1
 
