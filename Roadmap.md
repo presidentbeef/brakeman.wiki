@@ -56,6 +56,7 @@ Bug fixes/CVEs only!
 * Add remediation steps to warnings when created
 * Add `number_with_delimiter`, etc, to known bad, but have to check for `:raise => true`
 * Better highlighting of user input in HTML output
+* Add `rel="noreferrer"` to HTML report links
 * Clean up RubyParser "warnings"
 * Prettier HTML output
 * Move Checks information into Tracker#report where it makes sense
