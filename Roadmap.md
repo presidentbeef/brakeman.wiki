@@ -23,6 +23,9 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 ## 1.9.4
 Bug fixes/CVEs only!
 
+## 1.9.5
+Bug fixes/CVEs only!
+
 * [Arel false positive in SQL](https://github.com/presidentbeef/brakeman/issues/245)
 * Fix false positive reports of `Model#id` and `to_json`
 
