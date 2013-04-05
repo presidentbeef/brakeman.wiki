@@ -27,7 +27,6 @@ Bug fixes/CVEs only!
 Bug fixes/CVEs only!
 
 * [Arel false positive in SQL](https://github.com/presidentbeef/brakeman/issues/245)
-* Fix false positive reports of `Model#id` and `to_json`
 
 ## 2.0
 
@@ -42,6 +41,7 @@ Bug fixes/CVEs only!
 * Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"
 * Normalize SQL CVE warning messages to be less verbose
 * Bump confidence on mass assignment with `attr_protected` to medium
+* Fix false positive reports of `Model#id` and `to_json`
 
 ## 2.1
 
