@@ -2,6 +2,8 @@ This is a tentative roadmap/TODO list for Brakeman. Note that these are deadline
 
 ## 1.9
 
+* _Update to RubyParser 3.0_
+* _Handle Rails 4 [strong parameters](https://github.com/presidentbeef/brakeman/issues/88)_
 * _Optional intra-procedural data flow for simple helper methods_
 * _Switch to `multi_json` gem_
 * _Output Brakeman version_
@@ -26,22 +28,19 @@ Bug fixes/CVEs only!
 ## 1.9.5
 Bug fixes/CVEs only!
 
-* [Arel false positive in SQL](https://github.com/presidentbeef/brakeman/issues/245)
-
 ## 2.0
 
-* _Handle Rails 4 [strong parameters](https://github.com/presidentbeef/brakeman/issues/88)_
-* _Update to RubyParser 3.0_
-* Fix how mixin methods are handled - need to be duped
 * Standardize default config file location
-* Move `test/tests/test_*` to `test/tests/*`
-* Remove `timestamp` from JSON output
 * Relative paths by default for JSON
+* Remove `timestamp` from JSON output
 * Combine YAML/Marshal/JSON/CSV `load` checks into single check
 * Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"
 * Normalize SQL CVE warning messages to be less verbose
+* Normalize warning messages in general
+* Move `test/tests/test_*` to `test/tests/*`
 * Bump confidence on mass assignment with `attr_protected` to medium
 * Fix false positive reports of `Model#id` and `to_json`
+* Fix how mixin methods are handled - need to be duped
 
 ## 2.1
 
