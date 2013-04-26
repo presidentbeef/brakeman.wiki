@@ -39,7 +39,7 @@ Bug fixes/CVEs only!
 * Normalize warning messages in general
 * Move `test/tests/test_*` to `test/tests/*`
 * Bump confidence on mass assignment with `attr_protected` to medium
-* Fix false positive reports of `Model#id` and `to_json`
+* _Fix false positive reports of `Model#id` and `to_json`_
 * Fix how mixin methods are handled - need to be duped
 
 ## 2.1
