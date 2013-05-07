@@ -30,7 +30,7 @@ Bug fixes/CVEs only!
 
 ## 2.0
 
-* Standardize default config file location
+* _Standardize default config file location_
 * Relative paths by default for JSON
 * Remove `timestamp` from JSON output
 * Combine YAML/Marshal/JSON/CSV `load` checks into single check
