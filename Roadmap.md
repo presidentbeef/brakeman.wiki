@@ -31,11 +31,11 @@ Bug fixes/CVEs only!
 ## 2.0
 
 * _Standardize default config file location_
-* Relative paths by default for JSON
-* Remove `timestamp` from JSON output
-* Combine YAML/Marshal/JSON/CSV `load` checks into single check
-* Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"
-* Normalize SQL CVE warning messages to be less verbose
+* _Relative paths by default for JSON_
+* _Remove `timestamp` from JSON output_
+* _Combine YAML/Marshal/CSV `load` checks into single check_
+* _Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"_
+* _Normalize SQL CVE warning messages to be less verbose_
 * Normalize warning messages in general
 * Move `test/tests/test_*` to `test/tests/*`
 * Bump confidence on mass assignment with `attr_protected` to medium
@@ -44,12 +44,12 @@ Bug fixes/CVEs only!
 
 ## 2.1
 
-* Get rid of `Tracker#check_initializers` and `FindCall`
 * Allow `--compare` and `-o`/`-f` together for nicer diff reports
 * Split into two packages, brakeman + brakeman-min
 
 ## 2.x
 
+* Get rid of `Tracker#check_initializers` and `FindCall`
 * False positive configuration
 * Scan helpers and make them available in views for inter-procedural analysis
 * Add libs to call index
@@ -59,7 +59,7 @@ Bug fixes/CVEs only!
 * Add remediation steps to warnings when created
 * Add `number_with_delimiter`, etc, to known bad, but have to check for `:raise => true`
 * Better highlighting of user input in HTML output
-* Add `rel="noreferrer"` to HTML report links
+* _Add `rel="noreferrer"` to HTML report links_
 * Clean up RubyParser "warnings"
 * Prettier HTML output
 * Move Checks information into Tracker#report where it makes sense
