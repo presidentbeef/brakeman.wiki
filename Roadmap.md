@@ -36,16 +36,16 @@ Bug fixes/CVEs only!
 * _Combine YAML/Marshal/CSV `load` checks into single check_
 * _Change "Cross-Site Request Forgery" to "Cross Site Request Forgery"_
 * _Normalize SQL CVE warning messages to be less verbose_
-* Normalize warning messages in general
+* _Normalize warning messages in general_
 * Move `test/tests/test_*` to `test/tests/*`
-* Bump confidence on mass assignment with `attr_protected` to medium
+* _Bump confidence on mass assignment with `attr_protected` to medium_
 * _Fix false positive reports of `Model#id` and `to_json`_
-* Fix how mixin methods are handled - need to be duped
 
 ## 2.1
 
 * Allow `--compare` and `-o`/`-f` together for nicer diff reports
 * Split into two packages, brakeman + brakeman-min
+* Fix how mixin methods are handled - need to be duped
 
 ## 2.x
 
