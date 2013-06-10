@@ -28,7 +28,7 @@ Load YAML format file containing Brakeman configuration settings, probably gener
 
 Brakeman searches these files for configuration settings by default this option is not used:
 
-* `./config/brakeman.yml
+* `./config/brakeman.yml`
 * `~/.brakeman/config.yml`
 * `/etc/brakeman/config.yml`
 
