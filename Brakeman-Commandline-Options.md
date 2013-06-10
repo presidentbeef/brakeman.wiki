@@ -1,4 +1,4 @@
-Roughly alphabetical comprehensive list of Brakeman options, eventually with explanations.
+Comprehensive list of Brakeman options, with explanations.
 ***
 ##### -3, --rails3
 
