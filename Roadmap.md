@@ -43,15 +43,15 @@ Bug fixes/CVEs only!
 
 ## 2.1
 
-* Allow `--compare` and `-o`/`-f` together for nicer diff reports
-* Split into two packages, brakeman + brakeman-min
-* Fix how mixin methods are handled - need to be duped
-* Add `Tracker#warnings` instead of `Tracker#checks.all_warnings`
+* _Allow `--compare` and `-o`/`-f` together for nicer diff reports_
+* _Split into two packages, brakeman + brakeman-min_
+* _Add `Tracker#warnings` instead of `Tracker#checks.all_warnings`_
+* _Fix how mixin methods are handled - need to be duped_
 
 ## 2.x
 
+* _False positive configuration_
 * Get rid of `Tracker#check_initializers` and `FindCall`
-* False positive configuration
 * Scan helpers and make them available in views for inter-procedural analysis
 * Add libs to call index
 
