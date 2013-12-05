@@ -1,0 +1,7 @@
+Brakeman is offered "as a service" from several providers. This is only a list of known providers, not an endorsement or recommendation of any provider in particular.
+
+* [Code Climate](https://codeclimate.com/)
+* [Code Watch](https://www.codewatch.org/)
+* [Hakiri](https://hakiri.io/)
+* [PullReview](https://www.pullreview.com/)
+* [rails-brakeman.com](http://rails-brakeman.com/)
