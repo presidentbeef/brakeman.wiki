@@ -48,6 +48,10 @@ Bug fixes/CVEs only!
 * _Add `Tracker#warnings` instead of `Tracker#checks.all_warnings`_
 * _Fix how mixin methods are handled - need to be duped_
 
+## 2.4
+
+* Scan all versions in Gemfile.lock instead of special cases
+
 ## 2.x
 
 * _False positive configuration_
