@@ -50,7 +50,11 @@ Bug fixes/CVEs only!
 
 ## 2.4
 
-* Scan all versions in Gemfile.lock instead of special cases
+* _Scan all versions in Gemfile.lock instead of special cases_
+
+## 2.4.1
+
+Bugfixes/Internal improvements only
 
 ## 2.x
 
