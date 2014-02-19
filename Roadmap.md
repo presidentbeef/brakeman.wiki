@@ -54,7 +54,15 @@ Bug fixes/CVEs only!
 
 ## 2.4.1
 
-Bugfixes/Internal improvements only
+* CVEs only
+
+## 2.4.2
+
+* Bugfixes/Internal improvements only
+
+## 2.5.0
+
+* Reorganize CVE checks
 
 ## 2.x
 
