@@ -80,3 +80,4 @@ Bug fixes/CVEs only!
 * Clean up RubyParser "warnings"
 * Prettier HTML output
 * Move Checks information into Tracker#report where it makes sense
+* Add ability to have optional checks not enabled by default 
