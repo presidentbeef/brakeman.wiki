@@ -63,6 +63,7 @@ Bug fixes/CVEs only!
 ## 2.5.0
 
 * Reorganize CVE checks
+* Support `before_action` for Rails 4
 
 ## 2.x
 
