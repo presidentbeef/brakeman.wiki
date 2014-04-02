@@ -64,6 +64,7 @@ Bug fixes/CVEs only!
 
 * Reorganize CVE checks
 * Support `before_action` for Rails 4
+* Rescue divide by zero errors (and turn into warnings...?)
 
 ## 2.x
 
