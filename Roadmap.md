@@ -64,7 +64,8 @@ Bug fixes/CVEs only!
 
 * Reorganize CVE checks
 * Support `before_action` for Rails 4
-* Rescue divide by zero errors (and turn into warnings...?)
+* Don't warn on regex anchors in Rails 4 without 'multiline: true'
+* Warn on XSS in render :inline
 
 ## 2.x
 
@@ -72,6 +73,7 @@ Bug fixes/CVEs only!
 * Get rid of `Tracker#check_initializers` and `FindCall`
 * Scan helpers and make them available in views for inter-procedural analysis
 * Add libs to call index
+* Rescue divide by zero errors (and turn into warnings...?)
 
 ## Some Day
 
