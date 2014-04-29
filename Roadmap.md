@@ -64,7 +64,6 @@ Bug fixes/CVEs only!
 
 * Reorganize CVE checks
 * Support `before_action` for Rails 4
-* Don't warn on regex anchors in Rails 4 without 'multiline: true' (maybe)
 * Warn on XSS in render :inline
 * Support latest RailsLTS
 
