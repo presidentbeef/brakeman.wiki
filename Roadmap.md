@@ -62,10 +62,13 @@ Bug fixes/CVEs only!
 
 ## 2.5.0
 
-* Reorganize CVE checks
+* _Reorganize CVE checks_
 * Support `before_action` for Rails 4
-* Warn on XSS in render :inline
 * Support latest RailsLTS
+
+## 2.5.1
+
+* Warn on XSS in `render :inline`
 
 ## 2.x
 
@@ -74,6 +77,7 @@ Bug fixes/CVEs only!
 * Scan helpers and make them available in views for inter-procedural analysis
 * Add libs to call index
 * Rescue divide by zero errors (and turn into warnings...?)
+* Warn on `render :update` with user input
 
 ## Some Day
 
