@@ -75,9 +75,13 @@ Bug fixes/CVEs only!
 * _False positive configuration_
 * Get rid of `Tracker#check_initializers` and `FindCall`
 * Scan helpers and make them available in views for inter-procedural analysis
-* Add libs to call index
-* Rescue divide by zero errors (and turn into warnings...?)
 * Warn on `render :update` with user input
+
+## 3.0
+* Add libs to call index
+* Add ability to have optional checks not enabled by default 
+* Move Checks information into Tracker#report where it makes sense
+* Make `--separate-models` the default
 
 ## Some Day
 
@@ -85,7 +89,5 @@ Bug fixes/CVEs only!
 * Add `number_with_delimiter`, etc, to known bad, but have to check for `:raise => true`
 * Better highlighting of user input in HTML output
 * _Add `rel="noreferrer"` to HTML report links_
-* Clean up RubyParser "warnings"
 * Prettier HTML output
-* Move Checks information into Tracker#report where it makes sense
-* Add ability to have optional checks not enabled by default 
+* Rescue divide by zero errors (and turn into warnings...?)
