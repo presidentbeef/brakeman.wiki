@@ -82,6 +82,7 @@ Bug fixes/CVEs only!
 * Add ability to have optional checks not enabled by default 
 * Move Checks information into Tracker#report where it makes sense
 * Make `--separate-models` the default
+* In `BaseCheck`, only set `@has_user_input` once (i.e. `||=`) to match first not last
 
 ## Some Day
 
