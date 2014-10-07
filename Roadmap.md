@@ -79,10 +79,11 @@ Bug fixes/CVEs only!
 
 ## 3.0
 * Add libs to call index
-* Add ability to have optional checks not enabled by default 
+* _Add ability to have optional checks not enabled by default _
 * Move Checks information into Tracker#report where it makes sense
 * Make `--separate-models` the default
 * In `BaseCheck`, only set `@has_user_input` once (i.e. `||=`) to match first not last
+* Make `CheckSymbolDoS` an optional check
 
 ## Some Day
 
