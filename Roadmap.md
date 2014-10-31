@@ -78,9 +78,8 @@ Bug fixes/CVEs only!
 * Warn on `render :update` with user input
 
 ## 3.0
-* Add libs to call index
+* _Add libs to call index_
 * _Add ability to have optional checks not enabled by default_
-* Move Checks information into Tracker#report where it makes sense
 * _Make `--separate-models` the default_
 * In `BaseCheck`, only set `@has_user_input` once (i.e. `||=`) to match first not last
 * _Make `CheckSymbolDoS` an optional check_
