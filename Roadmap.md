@@ -84,6 +84,7 @@ Bug fixes/CVEs only!
 * In `BaseCheck`, only set `@has_user_input` once (i.e. `||=`) to match first not last
 * _Make `CheckSymbolDoS` an optional check_
 * Find a way to update ruby_parser and offset wrong line numbers
+* Do not format local variables as "local var"
 
 ## Some Day
 
