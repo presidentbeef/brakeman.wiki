@@ -66,16 +66,11 @@ Bug fixes/CVEs only!
 * Support `before_action` for Rails 4
 * Support latest RailsLTS
 
-## 2.5.1
-
-* Warn on XSS in `render :inline`
-
 ## 2.x
 
 * _False positive configuration_
 * Get rid of `Tracker#check_initializers` and `FindCall`
 * Scan helpers and make them available in views for inter-procedural analysis
-* Warn on `render :update` with user input
 
 ## 3.0
 * _Add libs to call index_
@@ -85,6 +80,7 @@ Bug fixes/CVEs only!
 * _Make `CheckSymbolDoS` an optional check_
 * Find a way to update ruby_parser and offset wrong line numbers
 * Do not format local variables as "local var"
+* Add warnings for rendering `text`, `update`, `inline` with user input
 
 ## Some Day
 
