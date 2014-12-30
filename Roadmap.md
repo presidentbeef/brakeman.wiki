@@ -63,7 +63,7 @@ Bug fixes/CVEs only!
 ## 2.5.0
 
 * _Reorganize CVE checks_
-* Support `before_action` for Rails 4
+* _Support `before_action` for Rails 4_
 * Support latest RailsLTS
 
 ## 2.x
@@ -76,7 +76,7 @@ Bug fixes/CVEs only!
 * _Add libs to call index_
 * _Add ability to have optional checks not enabled by default_
 * _Make `--separate-models` the default_
-* In `BaseCheck`, only set `@has_user_input` once (i.e. `||=`) to match first not last
+* In `BaseCheck`, only set `@has_user_input` once (i.e. `||=`) to match first not last (maybe)
 * _Make `CheckSymbolDoS` an optional check_
 * Find a way to update ruby_parser and offset wrong line numbers
 * Do not format local variables as "local var"
