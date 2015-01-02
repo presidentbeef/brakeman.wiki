@@ -81,6 +81,9 @@ Bug fixes/CVEs only!
 * Find a way to update ruby_parser and offset wrong line numbers
 * _Do not format local variables as "local var"_
 * Add warnings for rendering `text`, `update`, `inline` with user input
+* File disclosure CVEs check
+
+## 3.1
 
 ## Some Day
 
