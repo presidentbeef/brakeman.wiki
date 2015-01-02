@@ -85,6 +85,8 @@ Bug fixes/CVEs only!
 
 ## 3.1
 
+* Refactor XSS checks to have easier shared code
+
 ## Some Day
 
 * Add remediation steps to warnings when created
