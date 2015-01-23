@@ -80,8 +80,8 @@ Bug fixes/CVEs only!
 * _Make `CheckSymbolDoS` an optional check_
 * Find a way to update ruby_parser and offset wrong line numbers
 * _Do not format local variables as "local var"_
-* Add warnings for rendering `text`, `update`, `inline` with user input
-* File disclosure CVEs check
+* _Add warnings for rendering `text`, `inline`_
+* _File disclosure CVEs check_
 
 ## 3.1
 
