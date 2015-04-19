@@ -1,4 +1,4 @@
-The following tools have or provide Brakeman integration. This list is not an endorsement or recommendation of any tool in particular.
+The following tools with Brakeman integration. This list is not an endorsement or recommendation of any tool in particular.
 
 
 * [Code Dx](http://codedx.com/) runs a number of security tools (including Brakeman) and aggregates the results.
