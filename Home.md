@@ -10,15 +10,17 @@ Brakeman can also check your Rails application for specific global settings or b
 
 Each check is performed independently, so it is possible to run only a specific check or a subset of all available checks. Adding checks is also fairly simple, depending on what information the check requires.
 
-### Tools
-
-- [overcommit](https://github.com/brigade/overcommit) is a fully configurable and extendable Git hook manager with out-of-the-box support for running Brakeman as a Git pre-commit hook.
-
 ### Brakeman Users
 
 Are you using Brakeman? Want to know who is? Check out [this page](https://github.com/presidentbeef/brakeman/wiki/Brakeman-Users) to view or add your company to the list of those who have adopted Brakeman.
 
+#### Brakeman as a Service
+
 We also have a [list of "Brakeman as a Service" providers](https://github.com/presidentbeef/brakeman/wiki/Brakeman-as-a-Service).
+
+#### Tools
+
+[List of tools](https://github.com/presidentbeef/brakeman/wiki/Tools-Using-Brakeman) with Brakeman integration or plugins.
 
 ### Reporting Problems
 
