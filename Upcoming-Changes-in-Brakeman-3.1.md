@@ -1,4 +1,12 @@
-Some changes in Brakeman 3.1 may affect users in breaking ways.
+Some changes in Brakeman 3.1.0 may affect users in breaking ways.
+
+### Dropping Ruby 1.8 Support
+
+Brakeman will still parse and operate on Ruby 1.8 code just fine (thanks to ruby_parser), but will no longer officially support being run with Ruby 1.8.
+
+Actually, Brakeman 3.1 will probably run just fine on Ruby 1.8, but dependency management is becoming too difficult. Latest versions of HighLine and Slim no longer support 1.8.
+
+([changes](https://github.com/presidentbeef/brakeman/pull/684))
 
 ### Render Paths in JSON Reports
 
