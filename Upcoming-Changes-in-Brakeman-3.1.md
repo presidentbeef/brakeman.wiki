@@ -77,4 +77,4 @@ Fortunately, in almost all cases it will simplify code and in many cases it just
 
 See [the pull request](https://github.com/presidentbeef/brakeman/pull/690) for examples.
 
-Also note this is just the beginning of the changes...sorry! Hopefully this leads to improvements and makes it easier to write Brakeman code.
+Also note this is just the beginning of these internal changes...sorry! Hopefully this leads to improvements and makes it easier to write Brakeman code.
