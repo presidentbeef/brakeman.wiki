@@ -63,7 +63,7 @@ Brakeman rewrites several S-Expression names for no reason other than clarity (f
 
 The following node names are removed: `string_interp`, `string_eval`, `methdef`, `selfdef`, `call_with_block`.
 
-Unfortunately, this will change any fingerprints containing these node types. A tool is planned to be provided to migrate ignore files without having to manually update the fingerprints.
+Unfortunately, this will change any fingerprints containing these node types. A [quick script is available](https://gist.github.com/presidentbeef/52d5cce0fd26b901179e) to migrate ignore files without having to manually update the fingerprints.
 
 ([changes](https://github.com/presidentbeef/brakeman/pull/701))
 
