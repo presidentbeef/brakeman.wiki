@@ -1,4 +1,4 @@
-Reporting issues is one of the most helpful ways of improving Brakeman.
+Reporting issues is one of the most helpful ways of improving Brakeman. If opening a new issue seems like overkill, feel free to contact us [on Twitter](https://twitter.com/brakeman) or [Gitter](https://gitter.im/presidentbeef/brakeman).
 
 ## Submitting an Issue
 
