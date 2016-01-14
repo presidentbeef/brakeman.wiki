@@ -1,4 +1,4 @@
-Reporting issues is one of the most helpful ways of improving Brakeman. If submitting a full bug report seems like overkill, please try the [mailing list](http://brakemanscanner.org/contact/) or [Twitter](twitter.com/brakeman).
+Reporting issues is one of the most helpful ways of improving Brakeman.
 
 ## Submitting an Issue
 
