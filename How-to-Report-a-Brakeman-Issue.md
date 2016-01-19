@@ -63,8 +63,8 @@ Please follow the typical GitHub flow:
 These are some code conventions to follow so your code fits into the rest of Brakeman.
 
 * Must use typical Ruby 2 space indentation
-* Must work with Ruby 1.8
-* Prefer to wrap lines near 80 characters
+* Must work with Ruby 1.9.3
+* Prefer to wrap lines near 80 characters but it's not a hard rule
 
 ### Preparing Tests
 
