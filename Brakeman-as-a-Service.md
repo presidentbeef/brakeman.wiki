@@ -8,3 +8,4 @@ Brakeman is offered "as a service" from several providers. This is only a list o
 * [Hakiri](https://hakiri.io/)
 * [PullReview](https://www.pullreview.com/)
 * [rails-brakeman.com](http://rails-brakeman.com/)
+* [SideCI](https://sideci.com/)
