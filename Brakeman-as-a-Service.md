@@ -4,6 +4,7 @@ Brakeman is offered "as a service" from several providers. This is only a list o
 * [Codacy](https://www.codacy.com/)
 * [Code Climate](https://codeclimate.com/)
 * [Code Watch](https://www.codewatch.org/)
+* [Ebert](https://ebertapp.io)
 * [Gemnasium](https://gemnasium.com/) (beta)
 * [Hakiri](https://hakiri.io/)
 * [PullReview](https://www.pullreview.com/)
