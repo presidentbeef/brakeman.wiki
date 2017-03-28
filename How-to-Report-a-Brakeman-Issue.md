@@ -30,7 +30,9 @@ When reporting an error, please include all information about the error, includi
 
 ### False Positives/False Negatives
 
-False positives are warnings which are reported as problems, but are actually safe. (False negatives are when warnings should have been reported, but were not). False positives are expected to nearly any kind of security automation tool, but that doesn't mean we shouldn't try to minimize them.
+**When submitting a false positive, please include the **entire warning message** and the relevant code (if possible).**
+
+False positives are warnings which are reported as problems, but are actually safe. (False negatives are when warnings should have been reported, but were not). False positives are expected when running nearly any kind of security automation tool, but that doesn't mean we shouldn't try to minimize them.
 
 False positives/negatives typically fall into four categories:
 
