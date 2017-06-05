@@ -87,6 +87,12 @@ Bug fixes/CVEs only!
 
 * Refactor XSS checks to have easier shared code
 
+## 4.0
+
+* Switch to `-f plain` for default report
+* Something like `--report-direct` by default?
+* [`-z` by default](https://github.com/presidentbeef/brakeman/issues/852)
+
 ## Some Day
 
 * Add remediation steps to warnings when created
