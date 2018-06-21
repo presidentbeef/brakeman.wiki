@@ -5,7 +5,7 @@ Brakeman is offered "as a service" from several providers. This is only a list o
 * [Code Climate](https://codeclimate.com/)
 * [Code Watch](https://www.codewatch.org/)
 * [Ebert](https://ebertapp.io)
-* [Gemnasium](https://gemnasium.com/) (beta)
+* [GitLab](https://docs.gitlab.com/ee/user/project/merge_requests/sast.html)
 * [Hakiri](https://hakiri.io/)
 * [PullReview](https://www.pullreview.com/)
 * [rails-brakeman.com](http://rails-brakeman.com/)
