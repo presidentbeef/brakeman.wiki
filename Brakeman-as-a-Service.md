@@ -7,6 +7,5 @@ Brakeman is offered "as a service" from several providers. This is only a list o
 * [Ebert](https://ebertapp.io)
 * [GitLab](https://docs.gitlab.com/ee/user/project/merge_requests/sast.html)
 * [Hakiri](https://hakiri.io/)
-* [PullReview](https://www.pullreview.com/)
 * [rails-brakeman.com](http://rails-brakeman.com/)
 * [SideCI](https://sideci.com/)
