@@ -7,6 +7,5 @@ Brakeman is offered "as a service" from several providers. This is only a list o
 * [GitLab](https://docs.gitlab.com/ee/user/project/merge_requests/sast.html)
 * [GuardRails](https://www.guardrails.io/)
 * [Hakiri](https://hakiri.io/)
-* [rails-brakeman.com](http://rails-brakeman.com/)
 * [Sider](https://sider.review/)
 * [SourceLevel](https://sourcelevel.io/)
