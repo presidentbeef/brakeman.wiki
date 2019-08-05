@@ -125,7 +125,7 @@ This is a string representing the category of the warning. For example, `"Cross-
 
 Brakeman has a set of "warning codes" which allow associating a warning with an unchanging integer value representing a slightly-more-specific warning "type". These codes are defined in [`WarningCodes`](https://www.rubydoc.info/gems/brakeman/Brakeman/WarningCodes).
 
-Unfortunately, it is not easy to add new codes, so right now it is recommended to use an existing code.
+For custom rules, it is recommended to use `:custom_check` as the `:warning_code`.
 
 ##### message
 
