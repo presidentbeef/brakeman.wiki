@@ -11,7 +11,7 @@ All Brakeman checks look like this:
 ```ruby
 require 'brakeman/checks/base_check'
 
-class Brakeman::NameOfCheck < Brakeman::BaseCheck
+class Brakeman::CheckName < Brakeman::BaseCheck
   Brakeman::Checks.add self
 
   @description = ""
