@@ -170,10 +170,6 @@ Use this option to only report on direct, obvious uses of dangerous values. Othe
 
 This option is not always respected like it should be.
 
-##### --rake
-
-Generate a [Rake](http://rake.rubyforge.org/) task to run Brakeman and put it in `lib/tasks/brakeman.rake`. This allows one to run Brakeman with Rake, if that's something you are into.
-
 ##### -s *METHODS*, --safe-methods *METHODS*
 
 Mark the given methods as *XSS* safe.
