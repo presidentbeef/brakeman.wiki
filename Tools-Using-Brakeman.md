@@ -1,6 +1,7 @@
 The following tools with Brakeman integration. This list is not an endorsement or recommendation of any tool in particular.
 
 
+* [action-brakeman](https://github.com/reviewdog/action-brakeman) runs Brakeman on changed files in commits, as a Github Action.
 * [Code Dx](http://codedx.com/) runs a number of security tools (including Brakeman) and aggregates the results.
 * [Dradis](https://github.com/dradis/dradis-brakeman) is a reporting platform with a plugin to import Brakeman results.
 * [Electric Cloud](http://electric-cloud.com/plugins/directory/p/brakeman) has a plugin to run Brakeman.
